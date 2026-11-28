@@ -1,0 +1,80 @@
+{
+  "id": 9895095188,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178.13333,-18.05,178.13333,-18.05",
+    "geom:latitude":-18.05,
+    "geom:longitude":178.13333,
+    "gn:population":6898,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2202182 (Namosi Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2202182"
+        },
+        {
+            "citation":"GeoNames division 2202182 (Namosi Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2202182"
+        },
+        {
+            "citation":"GeoNames division 2202182 (Namosi Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2202182"
+        },
+        {
+            "citation":"GeoNames division 2202182 (Namosi Province): a level 2 division under GeoNames division 2205272 (Central Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2202182"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Namosi"
+    ],
+    "name:eng_x_variant":[
+        "Namosi Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671167,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2202182
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"a36a04f51733f2fd327acf010d5dc21c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095188,
+            "region_id":85671167
+        }
+    ],
+    "wof:id":9895095188,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Namosi",
+    "wof:parent_id":85671167,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.13333,
+    -18.05,
+    178.13333,
+    -18.05
+],
+  "geometry": {"coordinates":[178.13333,-18.05],"type":"Point"}
+}

@@ -1,0 +1,80 @@
+{
+  "id": 9895095192,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"179.25,-16.5,179.25,-16.5",
+    "geom:latitude":-16.5,
+    "geom:longitude":179.25,
+    "gn:population":72441,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2203875 (Macuata Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2203875"
+        },
+        {
+            "citation":"GeoNames division 2203875 (Macuata Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2203875"
+        },
+        {
+            "citation":"GeoNames division 2203875 (Macuata Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2203875"
+        },
+        {
+            "citation":"GeoNames division 2203875 (Macuata Province): a level 2 division under GeoNames division 2199295 (Northern Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2203875"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Macuata"
+    ],
+    "name:eng_x_variant":[
+        "Macuata Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671179,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2203875
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"37e7736ece3dd9ff18e05a6f92b2d09b",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095192,
+            "region_id":85671179
+        }
+    ],
+    "wof:id":9895095192,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Macuata",
+    "wof:parent_id":85671179,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    179.25,
+    -16.5,
+    179.25,
+    -16.5
+],
+  "geometry": {"coordinates":[179.25,-16.5],"type":"Point"}
+}

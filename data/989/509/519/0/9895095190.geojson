@@ -1,0 +1,80 @@
+{
+  "id": 9895095190,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178.75,-16.83333,178.75,-16.83333",
+    "geom:latitude":-16.83333,
+    "geom:longitude":178.75,
+    "gn:population":14176,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2203651 (Bua Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2203651"
+        },
+        {
+            "citation":"GeoNames division 2203651 (Bua Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2203651"
+        },
+        {
+            "citation":"GeoNames division 2203651 (Bua Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2203651"
+        },
+        {
+            "citation":"GeoNames division 2203651 (Bua Province): a level 2 division under GeoNames division 2199295 (Northern Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2203651"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Bua"
+    ],
+    "name:eng_x_variant":[
+        "Bua Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671179,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2203651
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"8a9eb26386592c35ad8dd22f11d114ea",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095190,
+            "region_id":85671179
+        }
+    ],
+    "wof:id":9895095190,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Bua",
+    "wof:parent_id":85671179,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.75,
+    -16.83333,
+    178.75,
+    -16.83333
+],
+  "geometry": {"coordinates":[178.75,-16.83333],"type":"Point"}
+}

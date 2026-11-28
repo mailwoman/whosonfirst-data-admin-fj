@@ -1,0 +1,80 @@
+{
+  "id": 9895095183,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178.5,-17.83333,178.5,-17.83333",
+    "geom:latitude":-17.83333,
+    "geom:longitude":178.5,
+    "gn:population":55692,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2198131 (Tailevu Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2198131"
+        },
+        {
+            "citation":"GeoNames division 2198131 (Tailevu Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2198131"
+        },
+        {
+            "citation":"GeoNames division 2198131 (Tailevu Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2198131"
+        },
+        {
+            "citation":"GeoNames division 2198131 (Tailevu Province): a level 2 division under GeoNames division 2205272 (Central Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2198131"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Tailevu"
+    ],
+    "name:eng_x_variant":[
+        "Tailevu Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671167,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2198131
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"13c33844fafa221e96b73a6eb7430a68",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095183,
+            "region_id":85671167
+        }
+    ],
+    "wof:id":9895095183,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Tailevu",
+    "wof:parent_id":85671167,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.5,
+    -17.83333,
+    178.5,
+    -17.83333
+],
+  "geometry": {"coordinates":[178.5,-17.83333],"type":"Point"}
+}
