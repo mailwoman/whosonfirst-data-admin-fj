@@ -1,0 +1,80 @@
+{
+  "id": 9895095189,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178.25,-17.83333,178.25,-17.83333",
+    "geom:latitude":-17.83333,
+    "geom:longitude":178.25,
+    "gn:population":160760,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2203150 (Naitasiri Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2203150"
+        },
+        {
+            "citation":"GeoNames division 2203150 (Naitasiri Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2203150"
+        },
+        {
+            "citation":"GeoNames division 2203150 (Naitasiri Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2203150"
+        },
+        {
+            "citation":"GeoNames division 2203150 (Naitasiri Province): a level 2 division under GeoNames division 2205272 (Central Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2203150"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Naitasiri"
+    ],
+    "name:eng_x_variant":[
+        "Naitasiri Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671167,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2203150
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"c0aaa6968d849ace45839ba6e3bb4bd0",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095189,
+            "region_id":85671167
+        }
+    ],
+    "wof:id":9895095189,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Naitasiri",
+    "wof:parent_id":85671167,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.25,
+    -17.83333,
+    178.25,
+    -17.83333
+],
+  "geometry": {"coordinates":[178.25,-17.83333],"type":"Point"}
+}

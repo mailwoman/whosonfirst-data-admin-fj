@@ -1,0 +1,80 @@
+{
+  "id": 9895095187,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"177.66667,-18,177.66667,-18",
+    "geom:latitude":-18.0,
+    "geom:longitude":177.66667,
+    "gn:population":58387,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2201984 (Nandronga and Navosa Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2201984"
+        },
+        {
+            "citation":"GeoNames division 2201984 (Nandronga and Navosa Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2201984"
+        },
+        {
+            "citation":"GeoNames division 2201984 (Nandronga and Navosa Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2201984"
+        },
+        {
+            "citation":"GeoNames division 2201984 (Nandronga and Navosa Province): a level 2 division under GeoNames division 2194371 (Western Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2201984"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Nandronga and Navosa"
+    ],
+    "name:eng_x_variant":[
+        "Nandronga and Navosa Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671181,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2201984
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"d184cab1c7b0efb3d39521f6a1b8ae48",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095187,
+            "region_id":85671181
+        }
+    ],
+    "wof:id":9895095187,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Nandronga and Navosa",
+    "wof:parent_id":85671181,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    177.66667,
+    -18.0,
+    177.66667,
+    -18.0
+],
+  "geometry": {"coordinates":[177.66667,-18],"type":"Point"}
+}

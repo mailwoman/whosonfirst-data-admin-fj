@@ -1,0 +1,80 @@
+{
+  "id": 9895095186,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178.16667,-17.5,178.16667,-17.5",
+    "geom:latitude":-17.5,
+    "geom:longitude":178.16667,
+    "gn:population":29464,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2198946 (Ra Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2198946"
+        },
+        {
+            "citation":"GeoNames division 2198946 (Ra Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2198946"
+        },
+        {
+            "citation":"GeoNames division 2198946 (Ra Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2198946"
+        },
+        {
+            "citation":"GeoNames division 2198946 (Ra Province): a level 2 division under GeoNames division 2194371 (Western Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2198946"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Ra"
+    ],
+    "name:eng_x_variant":[
+        "Ra Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671181,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2198946
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"4f61f5544ccebf4351247449d83a997a",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095186,
+            "region_id":85671181
+        }
+    ],
+    "wof:id":9895095186,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Ra",
+    "wof:parent_id":85671181,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.16667,
+    -17.5,
+    178.16667,
+    -17.5
+],
+  "geometry": {"coordinates":[178.16667,-17.5],"type":"Point"}
+}

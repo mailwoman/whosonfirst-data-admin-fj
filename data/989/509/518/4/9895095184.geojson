@@ -1,0 +1,80 @@
+{
+  "id": 9895095184,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178,-18.16667,178,-18.16667",
+    "geom:latitude":-18.16667,
+    "geom:longitude":178.0,
+    "gn:population":18249,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2198411 (Serua Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2198411"
+        },
+        {
+            "citation":"GeoNames division 2198411 (Serua Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2198411"
+        },
+        {
+            "citation":"GeoNames division 2198411 (Serua Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2198411"
+        },
+        {
+            "citation":"GeoNames division 2198411 (Serua Province): a level 2 division under GeoNames division 2205272 (Central Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2198411"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Serua"
+    ],
+    "name:eng_x_variant":[
+        "Serua Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671167,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2198411
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"087b805ea9b4b45b7fc96adc72371607",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095184,
+            "region_id":85671167
+        }
+    ],
+    "wof:id":9895095184,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Serua",
+    "wof:parent_id":85671167,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.0,
+    -18.16667,
+    178.0,
+    -18.16667
+],
+  "geometry": {"coordinates":[178,-18.16667],"type":"Point"}
+}

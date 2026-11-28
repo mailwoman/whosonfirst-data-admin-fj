@@ -1,0 +1,80 @@
+{
+  "id": 9895095195,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"178.22021,-18.99331,178.22021,-18.99331",
+    "geom:latitude":-18.99331,
+    "geom:longitude":178.22021,
+    "gn:population":10167,
+    "iso:country":"FJ",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 8617786 (Kadavu Province): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/8617786"
+        },
+        {
+            "citation":"GeoNames division 8617786 (Kadavu Province): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/8617786"
+        },
+        {
+            "citation":"GeoNames division 8617786 (Kadavu Province): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8617786"
+        },
+        {
+            "citation":"GeoNames division 8617786 (Kadavu Province): a level 2 division under GeoNames division 4036647 (Eastern Division).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/8617786"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kadavu"
+    ],
+    "name:eng_x_variant":[
+        "Kadavu Province"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632755,
+        85671173,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":8617786
+    },
+    "wof:country":"FJ",
+    "wof:geomhash":"fb35300c2d54b0021f94aa6755567824",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632755,
+            "county_id":9895095195,
+            "region_id":85671173
+        }
+    ],
+    "wof:id":9895095195,
+    "wof:lastmodified":1795896553,
+    "wof:name":"Kadavu",
+    "wof:parent_id":85671173,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-fj",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    178.22021,
+    -18.99331,
+    178.22021,
+    -18.99331
+],
+  "geometry": {"coordinates":[178.22021,-18.99331],"type":"Point"}
+}
