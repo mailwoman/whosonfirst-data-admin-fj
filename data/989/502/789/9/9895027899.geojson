@@ -9,6 +9,19 @@
     "geom:bbox":"-179.96296,-16.46028,-179.96296,-16.46028",
     "geom:latitude":-16.46028,
     "geom:longitude":-179.96296,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Kibeuri",
+    "gn:country_code":"FJ",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11706570,
+    "gn:latitude":-16.46028,
+    "gn:longitude":-179.96296,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Kibeuri",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11706570: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11706570"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027899,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Kibeuri",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

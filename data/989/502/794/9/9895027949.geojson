@@ -9,6 +9,19 @@
     "geom:bbox":"179.1778,-16.52957,179.1778,-16.52957",
     "geom:latitude":-16.52957,
     "geom:longitude":179.1778,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Nakavika",
+    "gn:country_code":"FJ",
+    "gn:dem":104,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11812640,
+    "gn:latitude":-16.52957,
+    "gn:longitude":179.1778,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Nakavika",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11812640: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11812640"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027949,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Nakavika",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

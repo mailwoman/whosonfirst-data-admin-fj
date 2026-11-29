@@ -9,6 +9,19 @@
     "geom:bbox":"-178.81787,-18.23293,-178.81787,-18.23293",
     "geom:latitude":-18.23293,
     "geom:longitude":-178.81787,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Vaga Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11709217,
+    "gn:latitude":-18.23293,
+    "gn:longitude":-178.81787,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Vaga Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671173 (Eastern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11709217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11709217"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027911,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Vaga Settlement",
     "wof:parent_id":85671173,
     "wof:placetype":"locality",

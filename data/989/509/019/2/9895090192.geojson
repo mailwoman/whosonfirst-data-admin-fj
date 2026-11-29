@@ -9,6 +9,19 @@
     "geom:bbox":"179.73023,-16.19778,179.73023,-16.19778",
     "geom:latitude":-16.19778,
     "geom:longitude":179.73023,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Silivakatini Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2198374,
+    "gn:latitude":-16.19778,
+    "gn:longitude":179.73023,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Silivakatini Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2198374: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2198374"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090192,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Silivakatini Settlement",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

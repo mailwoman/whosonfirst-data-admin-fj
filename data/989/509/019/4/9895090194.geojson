@@ -9,6 +9,19 @@
     "geom:bbox":"179.67767,-16.21951,179.67767,-16.21951",
     "geom:latitude":-16.21951,
     "geom:longitude":179.67767,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Matainadoi",
+    "gn:country_code":"FJ",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11618464,
+    "gn:latitude":-16.21951,
+    "gn:longitude":179.67767,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Matainadoi",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11618464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11618464"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090194,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Matainadoi",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

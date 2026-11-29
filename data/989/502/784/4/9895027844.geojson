@@ -9,6 +9,19 @@
     "geom:bbox":"179.57514,-16.36918,179.57514,-16.36918",
     "geom:latitude":-16.36918,
     "geom:longitude":179.57514,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Bulu Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11618138,
+    "gn:latitude":-16.36918,
+    "gn:longitude":179.57514,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Bulu Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11618138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11618138"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027844,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Bulu Settlement",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

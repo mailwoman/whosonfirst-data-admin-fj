@@ -9,6 +9,19 @@
     "geom:bbox":"-179.9145,-15.74431,-179.9145,-15.74431",
     "geom:latitude":-15.74431,
     "geom:longitude":-179.9145,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Nasevula Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11822876,
+    "gn:latitude":-15.74431,
+    "gn:longitude":-179.9145,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Nasevula Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11822876: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11822876"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090237,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Nasevula Settlement",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",
