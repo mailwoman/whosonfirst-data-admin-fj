@@ -9,7 +9,20 @@
     "geom:bbox":"178.22021,-18.99331,178.22021,-18.99331",
     "geom:latitude":-18.99331,
     "geom:longitude":178.22021,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Kadavu Province",
+    "gn:country_code":"FJ",
+    "gn:dem":317,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":8617786,
+    "gn:latitude":-18.99331,
+    "gn:longitude":178.22021,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Kadavu Province",
     "gn:population":10167,
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 8617786 (Kadavu Province): a level 2 division under GeoNames division 4036647 (Eastern Division).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/8617786"
+        },
+        {
+            "citation":"GeoNames row 8617786: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/8617786"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895095195,
-    "wof:lastmodified":1795896553,
+    "wof:lastmodified":1795932499,
     "wof:name":"Kadavu",
     "wof:parent_id":85671173,
     "wof:placetype":"county",

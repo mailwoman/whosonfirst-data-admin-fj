@@ -9,6 +9,19 @@
     "geom:bbox":"179.77685,-16.28451,179.77685,-16.28451",
     "geom:latitude":-16.28451,
     "geom:longitude":179.77685,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Iteni Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11616016,
+    "gn:latitude":-16.28451,
+    "gn:longitude":179.77685,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Iteni Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11616016: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11616016"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027836,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Iteni Settlement",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

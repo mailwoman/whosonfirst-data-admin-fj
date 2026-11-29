@@ -9,6 +9,19 @@
     "geom:bbox":"178.95393,-17.44348,178.95393,-17.44348",
     "geom:latitude":-17.44348,
     "geom:longitude":178.95393,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Dalice Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":0,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11877134,
+    "gn:latitude":-17.44348,
+    "gn:longitude":178.95393,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Dalice Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671173 (Eastern), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11877134: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11877134"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090240,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Dalice Settlement",
     "wof:parent_id":85671173,
     "wof:placetype":"locality",

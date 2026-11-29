@@ -9,7 +9,20 @@
     "geom:bbox":"179.25,-16.5,179.25,-16.5",
     "geom:latitude":-16.5,
     "geom:longitude":179.25,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Macuata Province",
+    "gn:country_code":"FJ",
+    "gn:dem":180,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":2203875,
+    "gn:latitude":-16.5,
+    "gn:longitude":179.25,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Macuata Province",
     "gn:population":72441,
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 2203875 (Macuata Province): a level 2 division under GeoNames division 2199295 (Northern Division).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2203875"
+        },
+        {
+            "citation":"GeoNames row 2203875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/2203875"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895095192,
-    "wof:lastmodified":1795896553,
+    "wof:lastmodified":1795932499,
     "wof:name":"Macuata",
     "wof:parent_id":85671179,
     "wof:placetype":"county",

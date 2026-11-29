@@ -9,6 +9,19 @@
     "geom:bbox":"179.30126,-16.54004,179.30126,-16.54004",
     "geom:latitude":-16.54004,
     "geom:longitude":179.30126,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Vunimasimasi Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11812634,
+    "gn:latitude":-16.54004,
+    "gn:longitude":179.30126,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Vunimasimasi Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11812634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11812634"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027945,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Vunimasimasi Settlement",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

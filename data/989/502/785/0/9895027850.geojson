@@ -9,6 +9,19 @@
     "geom:bbox":"-178.72112,-20.66122,-178.72112,-20.66122",
     "geom:latitude":-20.66122,
     "geom:longitude":-178.72112,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Lovoni",
+    "gn:country_code":"FJ",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11619207,
+    "gn:latitude":-20.66122,
+    "gn:longitude":-178.72112,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Lovoni",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671173 (Eastern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11619207: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11619207"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027850,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Lovoni",
     "wof:parent_id":85671173,
     "wof:placetype":"locality",

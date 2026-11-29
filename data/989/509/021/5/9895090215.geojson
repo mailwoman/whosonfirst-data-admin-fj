@@ -9,6 +9,19 @@
     "geom:bbox":"-179.98979,-16.47253,-179.98979,-16.47253",
     "geom:latitude":-16.47253,
     "geom:longitude":-179.98979,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Tabwewa Mean",
+    "gn:country_code":"FJ",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11706575,
+    "gn:latitude":-16.47253,
+    "gn:longitude":-179.98979,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Tabwewa Mean",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11706575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11706575"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090215,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Tabwewa Mean",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

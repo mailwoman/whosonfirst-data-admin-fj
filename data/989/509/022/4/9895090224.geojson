@@ -9,6 +9,19 @@
     "geom:bbox":"-179.77612,-16.76658,-179.77612,-16.76658",
     "geom:latitude":-16.76658,
     "geom:longitude":-179.77612,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Waibulu Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11709618,
+    "gn:latitude":-16.76658,
+    "gn:longitude":-179.77612,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Waibulu Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11709618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11709618"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090224,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Waibulu Settlement",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"177.20323,-17.85811,177.20323,-17.85811",
     "geom:latitude":-17.85811,
     "geom:longitude":177.20323,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Tavarua",
+    "gn:country_code":"FJ",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11829712,
+    "gn:latitude":-17.85811,
+    "gn:longitude":177.20323,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Tavarua",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671181 (Western), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11829712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11829712"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090238,
-    "wof:lastmodified":1795746149,
+    "wof:lastmodified":1795932499,
     "wof:name":"Tavarua",
     "wof:parent_id":85671181,
     "wof:placetype":"locality",

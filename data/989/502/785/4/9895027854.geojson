@@ -9,6 +9,19 @@
     "geom:bbox":"-179.28091,-17.74827,-179.28091,-17.74827",
     "geom:latitude":-17.74827,
     "geom:longitude":-179.28091,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Naivakadranu Settlement",
+    "gn:country_code":"FJ",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11705642,
+    "gn:latitude":-17.74827,
+    "gn:longitude":-179.28091,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Naivakadranu Settlement",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671173 (Eastern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11705642: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11705642"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027854,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Naivakadranu Settlement",
     "wof:parent_id":85671173,
     "wof:placetype":"locality",

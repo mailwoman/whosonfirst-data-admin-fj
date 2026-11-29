@@ -9,6 +9,19 @@
     "geom:bbox":"-179.98215,-16.78203,-179.98215,-16.78203",
     "geom:latitude":-16.78203,
     "geom:longitude":-179.98215,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Waiyero",
+    "gn:country_code":"FJ",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156359,
+    "gn:latitude":-16.78203,
+    "gn:longitude":-179.98215,
+    "gn:modification_date":"2020-04-18",
+    "gn:name":"Waiyero",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156359: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156359"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027976,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Waiyero",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",

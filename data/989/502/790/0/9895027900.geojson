@@ -9,6 +9,19 @@
     "geom:bbox":"-179.9665,-16.4671,-179.9665,-16.4671",
     "geom:latitude":-16.4671,
     "geom:longitude":-179.9665,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Te Bororan",
+    "gn:country_code":"FJ",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11706571,
+    "gn:latitude":-16.4671,
+    "gn:longitude":-179.9665,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Te Bororan",
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85671179 (Northern), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11706571: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11706571"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895027900,
-    "wof:lastmodified":1795735079,
+    "wof:lastmodified":1795932499,
     "wof:name":"Te Bororan",
     "wof:parent_id":85671179,
     "wof:placetype":"locality",
