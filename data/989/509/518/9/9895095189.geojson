@@ -9,7 +9,20 @@
     "geom:bbox":"178.25,-17.83333,178.25,-17.83333",
     "geom:latitude":-17.83333,
     "geom:longitude":178.25,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Naitasiri Province",
+    "gn:country_code":"FJ",
+    "gn:dem":407,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":2203150,
+    "gn:latitude":-17.83333,
+    "gn:longitude":178.25,
+    "gn:modification_date":"2019-04-27",
+    "gn:name":"Naitasiri Province",
     "gn:population":160760,
+    "gn:timezone":"Pacific/Fiji",
     "iso:country":"FJ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 2203150 (Naitasiri Province): a level 2 division under GeoNames division 2205272 (Central Division).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2203150"
+        },
+        {
+            "citation":"GeoNames row 2203150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/2203150"
         }
     ],
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895095189,
-    "wof:lastmodified":1795896553,
+    "wof:lastmodified":1795932499,
     "wof:name":"Naitasiri",
     "wof:parent_id":85671167,
     "wof:placetype":"county",
